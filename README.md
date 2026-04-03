@@ -1,4 +1,4 @@
-# 🌐 Node.js Simple HTTP Server
+#  Node.js Simple HTTP Server
 
 This is a basic Node.js server that serves multiple HTML pages with proper routing, status codes, and error handling.
 
@@ -56,17 +56,22 @@ services -- Services Page
 
 ----------------------------------------------------
 
-## 🧠 Notes
+##  Notes
 
 * Uses Node.js core modules (`http`, `fs`, `path`)
 * No external libraries required
 * Beginner-friendly project for learning backend basics
 
+
+## Deploy Link 
+https://originalmakedlaundrywave-vishal.netlify.app/
+
 --------------------------------------------
 -
-## 👨‍💻 Author
+##  Author
 
 Vishal Kumar
+
 
 ---
 -----------------------------------------------------
