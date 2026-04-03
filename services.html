@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet"  href="style.css" />
+
+    <title>Services</title>
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.services {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    color: teal;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card span {
+    font-weight: bold;
+    font-size: 18px;
+}
+.card img{
+    width: 100px auto;
+    border-radius: 40px;
+}
+
+@media (max-width: 768px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+<body >
+    <section id="services">
+    <nav>
+<div class="logo">
+        <img src="https://static.vecteezy.com/system/resources/previews/013/979/376/original/laundry-logo-design-template-vector.jpg" alt="logo" />
+        <h2>Loundry Wave</h2>
+    </div>
+    <div class="button-links">
+        <ul >
+            <li><a  href="/home">Home</a></li>
+            <li><a href="/services">Serveces</a></li>
+            <li><a href="/about">About-Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </div>
+</nav> 
+
+
+<section>
+    <div class="s-heading">
+        <h1>My Primium Services</h1>
+    </div>
+
+    <div class="service-list">
+       <div>
+        <img src=""  alt="" />
+        <span></span>
+       </div>
+    </div>
+     <div class="service-container">
+
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.IKL53pO5O55ky02XUCCM4AHaHa?w=176&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="" />
+            <h3>Wash & Fold</h3>
+            <p>Quick and affordable everyday laundry service.</p>
+            <span>₹50 / kg</span>
+        </div>
+
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.PIPEYoVpm3OQzBKG3DVrkAHaE7?w=244&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="" />
+
+            <h3>Dry Cleaning</h3>
+            <p>Premium cleaning for delicate and formal clothes.</p>
+            <span>₹120 / item</span>
+        </div>
+
+        <div class="card">
+                        <img src="https://th.bing.com/th/id/OIP.2FneW3ugGvwMXG6dNKxgZwHaE8?w=225&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="" />
+
+            <h3>Steam Iron</h3>
+            <p>Professional ironing for wrinkle-free clothes.</p>
+            <span>₹50 /Piece</span>
+        </div>
+
+        <div class="card">
+                        <img src="https://th.bing.com/th/id/OIP.aJKxPTx3S9ChG1SpgZiQ5QHaFb?w=245&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="" />
+
+            <h3>Express Delivery</h3>
+            <p>Same-day delivery for Urgent laundry needs.</p>
+            <span>₹80 Extra /piece </span>
+        </div>
+
+        <div class="card">
+                        <img src="https://th.bing.com/th/id/OIP.4CU4zCn7jH7o08dnc9_2pgHaFE?w=271&h=185&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="" />
+
+            <h3>Wedding Dress Cleaning</h3>
+            <p>Deep cleaning for all types Of Dress.</p>
+            <span>₹150 </span>
+        </div>
+
+        <div class="card">
+                        <img src="https://th.bing.com/th/id/OIP.WE4bKXsvKJFir10dqZ0QOgHaE8?w=224&h=180&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="" />
+
+            <h3>Blanket Cleaning</h3>
+            <p>Heavy-duty cleaning for blankets and quilts.</p>
+            <span>₹200</span>
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-section">
+            <h3>Laundry Wave</h3>
+            <p>Premium laundry service with fast delivery and gentle care.</p>
+        </div>
+
+        
+
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: laundrywave.in</p>
+            <p>Phone: +91 9876543210</p>
+        </div>
+<div class="footer-bottom">
+        <p>© 2026 Laundry Wave. All rights reserved.</p>
+    </div>
+    </div>
+
+    
+</footer>
+</body>
+</html>

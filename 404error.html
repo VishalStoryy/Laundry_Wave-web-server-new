@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404Error</title>
+    <style>
+           .error{
+            margin-left:30%;
+            margin-top: 15%;
+            font-size: 40px;
+            color: teal;
+           }
+           .p{
+            font-size: 20px;
+            font-weight: 600;
+         }
+         button {
+            background-color: orange;
+            padding: 12px;
+            border-radius: 20px;
+            border: 1px solid transparent;
+            font-family: arial;
+            font-size: 14px;
+            font-weight: 800;
+            color: rgb(96, 78, 231);
+         }
+
+         button:hover{
+            background-color: rgb(60, 172, 215);
+            color: white;
+            transform: translateY(-3px);
+            transition:  0.4s ease-in;
+         }
+    </style>
+</head>
+<body>
+    <section class="error">
+    <h1 >404. - Page Not Found</h1>
+    <p class="p">The page you are looking for does not exist./ <br> Check Internet Connection.....</p>
+    <a class="button" href="/home">
+            <button onclick="goBack()">Back to Home </button>
+    </a>
+  <script>
+   function goBack() {
+     window.history.back();
+ }
+</script>
+    </section>
+</body>
+</html>
